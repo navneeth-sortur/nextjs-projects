@@ -1,0 +1,4 @@
+{
+  "cSpell.words": ["clsx", "tailwindcss"],
+  "typescript.tsdk": "node_modules/typescript/lib"
+}
